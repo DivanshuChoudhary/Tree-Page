@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Earth | Tree Plantation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4fff4;
+color:#333;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+z-index:100;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#00ff6a;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00ff88;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+padding:60px;
+border-radius:20px;
+backdrop-filter:blur(8px);
+animation:fade 1.5s;
+}
+
+.hero h1{
+font-size:70px;
+color:white;
+}
+
+.hero p{
+color:white;
+margin:20px 0;
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#00b341;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+background:#009933;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.section{
+padding:100px 8%;
+text-align:center;
+}
+
+.section h2{
+font-size:45px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+transition:.5s;
+font-size:22px;
+}
+
+.card:hover{
+transform:translateY(-15px);
+}
+
+.benefits{
+background:linear-gradient(120deg,#0f9d58,#32cd32);
+color:white;
+padding:100px 8%;
+text-align:center;
+}
+
+.benefits h2{
+margin-bottom:40px;
+font-size:45px;
+}
+
+.benefit-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+font-size:22px;
+}
+
+.stats{
+display:flex;
+justify-content:space-around;
+padding:100px;
+background:#ecfff2;
+text-align:center;
+flex-wrap:wrap;
+}
+
+.stats h2{
+font-size:55px;
+color:green;
+}
+
+.gallery{
+padding:100px 8%;
+text-align:center;
+}
+
+.gallery h2{
+margin-bottom:40px;
+font-size:45px;
+}
+
+.images{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.images img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.images img:hover{
+transform:scale(1.08);
+}
+
+.testimonial{
+padding:100px 8%;
+background:#f0fff0;
+text-align:center;
+}
+
+.contact{
+padding:100px;
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+input{
+padding:18px;
+border-radius:10px;
+border:none;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+button{
+padding:18px;
+border:none;
+background:green;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+background:#006600;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(60px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.stats{
+gap:40px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+🌱 Green Earth
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#benefits">Benefits</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="overlay">
+
+<h1>Plant More Trees</h1>
+
+<p>Together We Can Make Earth Green Again</p>
+
+<a href="#contact" class="btn">
+Join Mission
+</a>
+
+</div>
+
+</section>
+
+
+<section id="about" class="section">
+
+<h2>About Our Mission</h2>
+
+<div class="cards">
+
+<div class="card">
+🌳
+<h3>Save Nature</h3>
+<p>Planting trees improves biodiversity and restores ecosystems.</p>
+</div>
+
+<div class="card">
+💧
+<h3>Clean Air</h3>
+<p>Trees absorb carbon dioxide and release oxygen.</p>
+</div>
+
+<div class="card">
+🌍
+<h3>Healthy Earth</h3>
+<p>Forests regulate climate and reduce global warming.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="benefits" id="benefits">
+
+<h2>Why Plant Trees?</h2>
+
+<div class="benefit-container">
+
+<div>
+✔ Improves Air Quality
+</div>
+
+<div>
+✔ Prevents Soil Erosion
+</div>
+
+<div>
+✔ Increases Rainfall
+</div>
+
+<div>
+✔ Supports Wildlife
+</div>
+
+<div>
+✔ Reduces Global Warming
+</div>
+
+<div>
+✔ Beautifies Environment
+</div>
+
+</div>
+
+</section>
+
+
+<section class="stats">
+
+<div>
+
+<h2 class="counter" data-target="50000">
+0
+</h2>
+
+<p>Trees Planted</p>
+
+</div>
+
+<div>
+
+<h2 class="counter" data-target="1500">
+0
+</h2>
+
+<p>Volunteers</p>
+
+</div>
+
+<div>
+
+<h2 class="counter" data-target="120">
+0
+</h2>
+
+<p>Cities Covered</p>
+
+</div>
+
+</section>
+
+
+<section id="gallery" class="gallery">
+
+<h2>Gallery</h2>
+
+<div class="images">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+
+<img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+<img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1">
+
+<img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+</div>
+
+</section>
+
+
+<section class="testimonial">
+
+<h2>What Volunteers Say</h2>
+
+<div class="cards">
+
+<div class="card">
+★★★★★
+<p>"Amazing experience planting trees."</p>
+<h4>- Rahul</h4>
+</div>
+
+<div class="card">
+★★★★★
+<p>"Together we created a greener future."</p>
+<h4>- Priya</h4>
+</div>
+
+<div class="card">
+★★★★★
+<p>"One tree today, better tomorrow."</p>
+<h4>- Aman</h4>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Become a Volunteer</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<button>Join Now</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Green Earth | Save Trees Save Life 🌱</p>
+
+</footer>
+
+<script src="script.js">
+    const counters = document.querySelectorAll(".counter");
+
+counters.forEach(counter => {
+
+const update = () => {
+
+const target = +counter.dataset.target;
+
+const current = +counter.innerText;
+
+const increment = target / 200;
+
+if(current < target){
+
+counter.innerText = Math.ceil(current + increment);
+
+setTimeout(update,15);
+
+}
+else{
+
+counter.innerText = target;
+
+}
+
+};
+
+update();
+
+});
+
+window.addEventListener("scroll",()=>{
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+const top=card.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+
+card.style.opacity="1";
+
+card.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".card").forEach(card=>{
+
+card.style.opacity="0";
+
+card.style.transform="translateY(50px)";
+
+card.style.transition="1s";
+
+});
+</script>
+
+</body>
+</html>
